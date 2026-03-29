@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — DogOfTheDay</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px; line-height: 1.7; color: #1a1a1a;
+      background: #fafafa; padding: 40px 20px 80px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 12px; padding: 48px 52px; box-shadow: 0 2px 16px rgba(0,0,0,0.07); }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 6px; color: #111; }
+    .meta { font-size: 0.85rem; color: #888; margin-bottom: 40px; }
+    h2 { font-size: 1.15rem; font-weight: 700; margin: 32px 0 10px; color: #111; }
+    p  { margin-bottom: 14px; color: #333; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 6px; color: #333; }
+    a  { color: #c47828; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block; background: #f5e6c8; color: #c47828;
+      font-size: 0.78rem; font-weight: 600; padding: 2px 10px;
+      border-radius: 20px; margin-bottom: 24px;
+    }
+    hr { border: none; border-top: 1px solid #eee; margin: 36px 0; }
+    @media (max-width: 600px) { .wrap { padding: 28px 22px; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">DogOfTheDay — Best Free Dog Photos Daily &nbsp;·&nbsp; Last updated: March 2025</p>
+  <span class="badge">Chrome Extension</span>
+
+  <p>
+    DogOfTheDay ("the Extension") is a Chrome browser extension that displays daily dog photos with breed information.
+    This policy explains what data is collected, how it is used, and your rights as a user.
+    We believe in full transparency: <strong>we do not collect, store, or sell any personal information.</strong>
+  </p>
+
+  <h2>1. Data We Do Not Collect</h2>
+  <p>The Extension does not collect, transmit, or share any of the following:</p>
+  <ul>
+    <li>Your name, email address, or any personally identifiable information</li>
+    <li>Your browsing history or activity on any website</li>
+    <li>Your location or device identifiers</li>
+    <li>Any financial or payment card information</li>
+    <li>Any data from web pages you visit</li>
+  </ul>
+
+  <h2>2. Data Stored Locally on Your Device</h2>
+  <p>
+    The Extension uses <code>chrome.storage.local</code> to save preferences and state
+    <strong>on your device only</strong>. This data never leaves your browser unless you
+    explicitly export it. It includes:
+  </p>
+  <ul>
+    <li><strong>Seen image IDs</strong> — a list of dog photo IDs you have already viewed, used to prevent repeats</li>
+    <li><strong>Daily usage count</strong> — how many dogs you have viewed today, used to enforce the free tier limit</li>
+    <li><strong>Favourite dog photos</strong> — photos you have saved by tapping the heart icon (premium feature)</li>
+    <li><strong>Subscription tier</strong> — whether you are on the Free, Monthly, Yearly, or Lifetime plan</li>
+    <li><strong>Popup size preference</strong> — your chosen popup dimensions</li>
+    <li><strong>Review status</strong> — whether you have received the review reward (stored locally only)</li>
+  </ul>
+
+  <h2>3. Third-Party Services</h2>
+
+  <h2 style="font-size:1rem; margin-top:16px;">3a. TheDogAPI</h2>
+  <p>
+    The Extension fetches dog photos and breed information from
+    <a href="https://thedogapi.com" target="_blank" rel="noopener">TheDogAPI</a>
+    (<code>api.thedogapi.com</code>). Requests are made without any user-identifying
+    information. TheDogAPI may log standard HTTP request metadata (IP address, timestamp)
+    in accordance with their own
+    <a href="https://thedogapi.com/privacy" target="_blank" rel="noopener">privacy policy</a>.
+    No personal data about you is sent to TheDogAPI.
+  </p>
+
+  <h2 style="font-size:1rem; margin-top:16px;">3b. ExtensionPay (Stripe)</h2>
+  <p>
+    Premium subscriptions are processed by
+    <a href="https://extensionpay.com" target="_blank" rel="noopener">ExtensionPay</a>,
+    which uses <a href="https://stripe.com" target="_blank" rel="noopener">Stripe</a>
+    for secure payment processing. When you upgrade, you are directed to a hosted payment
+    page operated by ExtensionPay. Payment information (card details, billing address)
+    is entered on ExtensionPay's page and processed by Stripe — it is never visible to
+    or stored by the Extension itself.
+  </p>
+  <p>
+    ExtensionPay communicates with <code>extensionpay.com</code> to verify your
+    subscription status. This request includes your Chrome extension installation ID
+    (a random identifier specific to the Extension, not your Google account) and is
+    used solely to confirm whether your plan is active. See ExtensionPay's
+    <a href="https://extensionpay.com/privacy" target="_blank" rel="noopener">privacy policy</a>
+    for full details.
+  </p>
+
+  <h2>4. Permissions Used</h2>
+  <p>The Extension requests the following Chrome permissions:</p>
+  <ul>
+    <li><strong>storage</strong> — to save your preferences, seen-photo history, and favourites locally on your device</li>
+    <li><strong>alarms</strong> — to reset your daily usage count automatically at midnight</li>
+  </ul>
+  <p>
+    The Extension also declares host permissions for <code>extensionpay.com</code>
+    (to verify subscription status) and <code>api.thedogapi.com</code> (to fetch dog photos).
+    No other websites or domains are accessed.
+  </p>
+
+  <h2>5. Cookies</h2>
+  <p>
+    The Extension does not set or read any cookies. Cookies used on ExtensionPay's
+    payment page are governed by their own policy.
+  </p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>
+    The Extension does not knowingly collect any data from children under the age of 13.
+    The Extension contains no content inappropriate for children and is suitable for all ages.
+  </p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>
+    If this privacy policy changes, the updated version will be published at this URL
+    with an updated "Last updated" date. Continued use of the Extension after changes
+    are posted constitutes acceptance of the new policy.
+  </p>
+
+  <h2>8. Contact</h2>
+  <p>
+    If you have any questions about this privacy policy or the Extension, please open
+    an issue on our
+    <a href="https://github.com/darkmessiah0071" target="_blank" rel="noopener">GitHub profile</a>
+    or leave a message via the Chrome Web Store listing.
+  </p>
+
+  <hr/>
+  <p style="font-size:0.8rem; color:#aaa;">
+    DogOfTheDay · Chrome Extension ID: cpmaijgiccgapmoiddhhflghmpffekkgfb ·
+    Developer: darkmessiah0071 · <a href="https://github.com/darkmessiah0071" target="_blank" rel="noopener">github.com/darkmessiah0071</a>
+  </p>
+
+</div>
+</body>
+</html>
